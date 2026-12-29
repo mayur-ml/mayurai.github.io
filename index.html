@@ -1,698 +1,514 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    
-    <meta name="description" content="Mayur B. Ingole | Machine Learning Engineer with experience in AI, Deep Learning, NLP, and Computer Vision.">
-    <meta name="author" content="Mayur B. Ingole">
-    
-    <meta name="keywords" content="Mayur Ingole, Mayur B. Ingole, Machine Learning Engineer, AI Engineer, Artificial Intelligence, Deep Learning, Computer Vision, Natural Language Processing, NLP, Generative AI, LLM, Large Language Models, GPT, ChatGPT, BERT, Transformers, Reinforcement Learning, Self-Supervised Learning, Semi-Supervised Learning, Supervised Learning, Unsupervised Learning, Convolutional Neural Networks, CNN, RNN, LSTM, GANs, Diffusion Models, PyTorch, TensorFlow, OpenCV, Scikit-learn, HuggingFace, Keras, FastAI, NumPy, Pandas, MLOps, Model Deployment, AI Research, Data Science, ML Architect, ML Systems, AI Solutions, Explainable AI, XAI, Prompt Engineering, AI Startups, ML Consultant, Speech AI, Vision AI, AI Portfolio, AI Developer, AI Projects, AI Engineer India, ML Tutorials, AI for Business, Neural Networks, AI Applications, AI Ethics, AI Personal Branding, AI Resume, AI Profile, AI Portfolio Website, Trending AI Engineer">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mayur B. Ingole | Machine Learning Engineer</title>
+  <meta name="description" content="Mayur B. Ingole | Machine Learning Engineer with experience in AI, Deep Learning, NLP, and Computer Vision.">
+  <meta name="author" content="Mayur B. Ingole">
+  <meta name="theme-color" content="#15181a">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://mayurai.com/">
 
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mayurai.com/">
+  <meta property="og:title" content="Mayur B. Ingole | Machine Learning Engineer">
+  <meta property="og:description" content="Machine Learning Engineer with experience in AI, Deep Learning, NLP, and Computer Vision.">
+  <meta property="og:image" content="https://mayurai.com/assets/imgs/site/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A river valley at dusk, half drawn as an edge map and half as a photograph, with Mayur B. Ingole looking across it.">
+  <meta name="twitter:card" content="summary_large_image">
 
-    <title>Mayur.ai</title>
-    
-    <!-- font icons -->
-    <link rel="stylesheet" href="assets/vendors/themify-icons/css/themify-icons.css">
-    <!-- Bootstrap + JohnDoe main styles -->
-    <link rel="stylesheet" href="assets/css/johndoe.css">
+  <link rel="icon" href="assets/imgs/site/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/imgs/site/favicon-48.png" sizes="48x48" type="image/png">
+  <link rel="apple-touch-icon" href="assets/imgs/site/favicon-180.png">
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-D9BLSGXKBJ"></script>
-    <script>
+  <link rel="preload" href="assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    (function (root) {
+      root.classList.add('js');
+      // Show the opening screen once per session, unless the link points at a section.
+      var seen = false;
+      try { seen = sessionStorage.getItem('intro-seen'); } catch (e) {}
+      if (/[?&]intro\b/.test(location.search) || (!seen && location.hash.length < 2)) root.classList.add('intro');
+    })(document.documentElement);
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mayur B. Ingole",
+    "url": "https://mayurai.com/",
+    "jobTitle": "Machine Learning Engineer",
+    "email": "mailto:myringole@gmail.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/mayur-ingole-415386170",
+      "https://github.com/Mayur-ml",
+      "https://x.com/MAYURINGOLE16",
+      "https://medium.com/@myringoleMLGOD"
+    ]
+  }
+  </script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D9BLSGXKBJ"></script>
+  <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
     gtag('config', 'G-D9BLSGXKBJ');
-</script>
+  </script>
 </head>
-
-<body data-spy="scroll" data-target=".navbar" data-offset="40" id="home">
-    
-    <header class="header">
-        <div class="container">
-
-            </ul>  
-            <div class="header-content">
-                <h4 class="header-subtitle" >Hello, I am</h4>
-                <h3 class="header-title">Mayur B. Ingole</h3>
-                <h5 class="header-mono" >Machine Learning Engineer | Traveller</h5>
-                <a href="https://www.linkedin.com/in/mayur-ingole-415386170" target="_blank" class="btn btn-primary btn-rounded" style="margin-right: 10px;">
-                    <i class="ti-linkedin pr-3"></i>Linkedin
-                </a>
-                
-            </div>
-        </div>
-    </header>
-    <nav class="navbar sticky-top navbar-expand-lg navbar-light bg-white" data-spy="affix" data-offset-top="510">
-        <div class="container">
-            <button class="navbar-toggler ml-auto" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse mt-sm-20 navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav mr-auto">
-                    <li class="nav-item">
-                        <a href="#home" class="nav-link">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#about" class="nav-link">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#resume" class="nav-link">Resume</a>
-                    </li>
-                </ul>
-                <ul class="navbar-nav brand">
-                    <img src="assets/imgs/a.png" alt="" class="brand-img">
-                    <li class="brand-txt">
-                        <h5 class="brand-title">Mayur Ingole</h5>
-                        <div class="brand-subtitle">Machine Learning Engineer</div>
-                    </li>
-                </ul>
-                <ul class="navbar-nav ml-auto">
-                    <li class="nav-item">
-                        <a href="#blog" class="nav-link">Blog</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#projects" class="nav-link">projects</a>
-                    </li>
-                    <li class="nav-item last-item">
-                        <a href="#contact" class="nav-link">Contact</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-    <div class="container-fluid">
-        <div id="about" class="row about-section">
-            <div class="col-lg-4 about-card">
-                <h3 class="font-weight-light">Who am I ?</h3>
-                <span class="line mb-5"></span>
-                <h5 class="mb-3">Machine Learning Engineer</h5>
-                <h9 class="mt-20">As an AI enthusiast deeply immersed in the ever-evolving world of technology, my journey has led me to an exhilarating intersection where I explore 
-                    the frontiers of Generative AI, 3D GANs, Transformers, and Multi-modal Machine Learning. <strong>I’m currently rocking the Data Scientist
-                         role,</strong> I specialize in leveraging cutting-edge open-source models for speech and image processing, driving innovation in ongoing projects. My passion lies in pushing the boundaries of ML capabilities while fostering development within my team. With a proven track record of collecting, cleaning, and analyzing data, as well as building and deploying machine learning models, I am dedicated to delivering impactful solutions for real-world challenges.</h9>
-                
-            </div>
-            <div class="col-lg-4 about-card">
-                <h3 class="font-weight-light">My </h3>
-            </ul> 
-            </ul> 
-            </ul> 
-                <h3 class="font-weight-light">Personal Info</h3>
-                <span class="line mb-5"></span>
-                <ul class="mt40 info list-unstyled">
-                    <li><span>Birthdate</span> : 14/08/2000</li>
-                    <li><span>Email</span> : myringole@gmail.com</li>
-                    <li><span>Address</span> :  Bengaluru,India.</li>
-                </ul>
-                <style>
-                    .social-icons {
-                        list-style: none;
-                        padding: 0;
-                    }
-                
-                    .social-item {
-                        display: inline-block;
-                        margin-right: 10px;
-                    }
-                
-                    .social-link {
-                        font-size: 24px;
-                        color: #333;
-                        transition: color 0.3s;
-                    }
-                
-                    .social-link:hover {
-                        color: #007bff; /* Change this color as per your design */
-                    }
-                
-                    .btn-custom {
-                        display: block;
-                        width: 100%;
-                        margin-top: 10px;
-                        text-align: center;
-                    }
-                </style>
-                
-                </ul>
-                <a href="https://drive.google.com/drive/folders/1gjOrhBAaJQPXz1S-Lf3fMHDxD2tjFVDh?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-outline-danger btn-custom"><i class="ti-world"></i> Download My CV</a>
-                <a href="https://www.linkedin.com/in/mayur-ingole-415386170" target="_blank" rel="noopener noreferrer" class="btn btn-outline-danger btn-custom"><i class="ti-linkedin"></i> Linkedin </a>
-                <a href="https://github.com/Mayur-ml" target="_blank" rel="noopener noreferrer" class="btn btn-outline-danger btn-custom"><i class="ti-github"></i> Github </a>
-                <a href="https://x.com/MAYURINGOLE16" target="_blank" rel="noopener noreferrer" class="btn btn-outline-danger btn-custom"><i class="ti-twitter"></i></i> Twitter</a>
-                <a href="https://medium.com/@myringoleMLGOD" target="_blank" rel="noopener noreferrer" class="btn btn-outline-danger btn-custom"><i class="ti-medium"></i> Medium </a>
-                
-                
-                  
-            </div>
-            <div class="col-lg-4 about-card">
-                <h3 class="font-weight-light">My Expertise</h3>
-                <span class="line mb-5"></span>
-                <div class="row">
-                    <div class="col-1 text-danger pt-1"><i class="ti-crown icon-lg"></i></div>
-                    <div class="col-10 ml-auto mr-3">
-                        <h6>Deep Learning</h6>
-                        <p class="subtitle">Computer Vision, Generative AI, 3D
-                            Reconstruction, Multimodal Deep Learning,
-                            Graph Neural Networks, Natural Language
-                            Processing, LLM's, and classical ML
-                            algorithms.</p>
-                        <hr>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="col-1 text-danger pt-1"><i class="ti-paint-bucket icon-lg"></i></div>
-                    <div class="col-10 ml-auto mr-3">
-                        <h6>Machine Learning- TechStack</h6>
-                        <p class="subtitle">PyTorch ,OpenCV,
-                            HuggingFace , PyTorch Lightning,
-                            Transformers, TensorRT, Torchscript,
-                            ONNX ,Numpy, Pandas, Linux.</p>
-                        <hr>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="col-1 text-danger pt-1"><i class="ti-rocket icon-lg"></i></div>
-                    <div class="col-10 ml-auto mr-3">
-                        <h6>Programming languages</h6>
-                        <p class="subtitle">Python, SQL, HTML.</p>
-                        <hr>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="col-1 text-danger pt-1"><i class="ti-cloud icon-lg"></i></div>
-                    <div class="col-10 ml-auto mr-3">
-                        <h6>Cloud Platforms</h6>
-                        <p class="subtitle">AWS -> S3 Bucket,
-                            Amazon RDS, AWS-EC2 Instance,
-                            Sagemaker, Lambda.</p>
-                        <hr>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="col-1 text-danger pt-1"><i class="ti-server icon-lg"></i></div>
-                    <div class="col-10 ml-auto mr-3">
-                        <h6>Databases</h6>
-                        <p class="subtitle">MySQL, MongoDB.</p>
-                        <hr>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="col-1 text-danger pt-1"><i class="ti-world icon-lg"></i></div>
-                    <div class="col-10 ml-auto mr-3">
-                        <h6>Web Framework</h6>
-                        <p class="subtitle">API, Flask, FastAPI,
-                            Postman, RestFull API.</p>
-                            <hr>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <html lang="en">
-            <head>
-            <meta charset="UTF-8">
-            <meta name="viewport" content="width=device-width, initial-scale=1.0">
-            <title>My Resume></title>
-            <style>
-            .resume .container {
-                width: 190%;
-                margin: 0px auto;
-            }
-            .resume .title {
-                font-size: 1.2rem;
-                color: #dc3545; /* Text color: Danger color */
-            }
-            h2 {
-            text-align: center;
-            margin-bottom: 40px;
-            }
-            .resume .subtitle {
-                font-size: 1rem;
-                text-align: justify;
-                padding: 10px 0;
-            }
-            </style>
-            </head>
-            <body>
-            <section class="section resume" id="resume">
-                <div class="container">
-        <div class="container">
-            <h2 class="mb-5"><span class="text-danger">My</span> Resume</h2>
-            <div class="row">
-                <div class="col-md-6 col-lg-4">
-                    <div class="card">
-                    <div class="card-header">
-                            <div class="mt-2">
-                                <h4>PROFESSIONAL EXPERIENCE</h4>
-                                <span class="line"></span>  
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <h6 class="title">2/2025 - present</h6>
-                            <h5 class="title">Machine Learning Engineer</h5>
-                            <h6>Stealth Mode - Bengaluru. (Remote)</h6>
-                            <p class="subtitle">Early-stage. Zero to one. Building next-gen AI agents from absolute zero. Crafting mind-blowing generative models & hyper-realistic speech synthesis to redefine how humans talk to machines. If it sounds crazy, you're not dreaming — we're making it real.</p>
-                            <hr>
-                            <h6 class="title">8/2023 - 2/2025</h6>
-                            <h5 class="title">Machine Learning Analyst</h5>
-                            <h6>NeuralGarage (VisualDub.ai) - Bengaluru.</h6>
-                            <p class="subtitle">Developed cutting-edge models for speech and image processing and reworked research to enhance facial landmarks tracking and audio techniques. Created a robust desktop editor for VisualDub.ai with Python-PyQt, including features for updates, anti-piracy, and user management. Spearheaded integration of advanced systems for improved functionality and security. Actively contributed to internal initiatives, driving innovation and elevating the organization's machine learning capabilities.</p>
-                            <hr>
-                            <h6 class="title">02/2023 – 08/2023</h6>
-                            <h5 class="title">Data Scientist</h5>
-                            <h6>Connou - Tübingen, Germany. (Remote)</h6>
-                            <p class="subtitle">Enhanced organization's application connecting algorithm, while collecting, cleaning, and preparing extensive user data for analysis, implementing ML models, and building data processing pipelines. Proficiently developed clean, efficient Python code with thorough unit testing, actively contributing to business strategy formulation and execution.</p>
-                            <hr>
-                            <h6 class="title">11/2022 – 02/2023</h6>
-                            <h5 class="title">Data Scientist - Intern</h5>
-                            <h6>innodatatics.ai - Bengaluru. </h6>
-                            <p class="subtitle">Supported senior team members in ML projects, conducting data preprocessing, model development, and evaluation, while also contributing innovative ideas and insights derived from exploratory data analysis, algorithm implementation, and hyperparameter tuning.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4">
-                    <div class="card">
-                    <div class="card-header">
-                            <div class="mt-2">
-                                <h4>EDUCATION</h4>
-                                <span class="line"></span>  
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <h6 class="title">2019 - 2022</h6>
-                            <p class="title">Bachelor's Of Engineering</p>
-                            <p class="subtitle">CGPA : 8.98 / 10</p>
-                            <p class="subtitle">During my mechanical engineering studies, exposure to MATLAB and C++ sparked my interest in computational mathematics and technical computing. Discovering OpenAI's GPT-2 paper and witnessing AI's potential amid the COVID-19 pandemic served as transformative moments, motivating me to explore machine learning. This journey allowed me to bridge my engineering background with the dynamic field of artificial intelligence. Alongside, I cultivated a robust foundation in mechanical engineering, enhancing my interdisciplinary expertise and preparing me for the challenges ahead.</p>
-                            <hr>
-                            <h6 class="title">2016 - 2019</h6>
-                            <p class="title">Diploma in Mechanical Engineering</p>
-                            <p class="subtitle">During my diploma in mechanical engineering, I acquired foundational knowledge and practical skills in various aspects of mechanical design, analysis, and manufacturing. This hands-on experience laid the groundwork for my further studies and career pursuits in the field.</p>
-                            <hr>
-                            <h6 class="title">2016</h6>
-                            <p class="title">High School</p>
-                            <p class="subtitle">In high school, I developed a strong academic foundation and honed essential skills through both classroom learning and extracurricular activities.</p>
-                        </div>
-                    </div>
-                </div>
-                    
-    
-                <div class="col-lg-4">
-                    <div class="card">
-                       <div class="card-header">
-                            <div class="pull-left">
-                                <h4 class="mt-2">Skills</h4>
-                                <span class="line"></span>  
-                            </div>
-                        </div>
-                        <div class="card-body pb-2">
-                           <h6>Deep learning</h6>
-                            <div class="progress mb-3">
-                                <div class="progress-bar bg-danger" role="progressbar" style="width: 97%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                            <h6>Computer Vision</h6>
-                            <div class="progress mb-3">
-                                <div class="progress-bar bg-danger" role="progressbar" style="width: 85%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                            <h6>Classical Machine Learning</h6>
-                            <div class="progress mb-3">
-                                <div class="progress-bar bg-danger" role="progressbar" style="width: 85%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                            <h6>PyQt - Designing GUI applications</h6>
-                            <div class="progress mb-3">
-                                <div class="progress-bar bg-danger" role="progressbar" style="width: 70%" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                            <h6>Data Analytics</h6>
-                            <div class="progress mb-3">
-                                <div class="progress-bar bg-danger" role="progressbar" style="width: 90%" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                            <h6>Tableau</h6>
-                            <div class="progress mb-3">
-                                <div class="progress-bar bg-danger" role="progressbar" style="width: 60%" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="card">
-                       <div class="card-header">
-                            <div class="pull-left">
-                                <h4 class="mt-2">Languages</h4>
-                                <span class="line"></span>  
-                            </div>
-                        </div>
-                        <div class="card-body pb-2">
-                           <h6>English</h6>
-                            <div class="progress mb-3">
-                                <div class="progress-bar bg-danger" role="progressbar" style="width: 80%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                            <h6>Marathi</h6>
-                            <div class="progress mb-3">
-                                <div class="progress-bar bg-danger" role="progressbar" style="width: 90%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                            <h6>Hindi</h6>
-                            <div class="progress mb-3">
-                                <div class="progress-bar bg-danger" role="progressbar" style="width: 67%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <section class="section bg-dark py-5">
-    <div class="container text-center">
-        <h2 class="text-light mb-5 font-weight-normal" style="text-align: center; padding: 20px;">
-            Got an idea, project, or just want to talk AI? Whether it's a collaboration or a deep tech discussion, I'm all ears.<br>
-            If you're in Bengaluru or Nagpur — the coffee's on me!
-        </h2>
-
-        <button class="btn bg-primary w-lg">Contact me at myringole@gmail.com</button>
-    </div>
+<body>
+<!-- INTRO: settings in assets/js/intro.js, card art in assets/imgs/intro/ -->
+<section class="intro-screen" id="intro" aria-label="Introduction">
+  <div class="intro-card" id="intro-card"></div>
+  <div class="intro-text">
+    <p class="intro-hello">Hello,<br> I am Mayur</p>
+    <p class="intro-role">Machine Learning Engineer | Traveller</p>
+    <button type="button" class="solid" data-enter>Enter the site</button>
+    <p class="intro-hint">Pull the card around, or click it to turn it over.</p>
+  </div>
+  <button type="button" class="intro-skip" data-enter>Skip intro</button>
 </section>
 
-    <section class="section" id="blog">
-        <div class="container">
-            <h2 class="mb-5">Blogs | News<span class="text-danger"></span></h2>
-            <div class="row">
-                <div class="blog-card">
-                    <div class="img-holder">
-                        <img src="assets/imgs/blognvidia.jpeg" alt="Download free bootstrap 4 landing page, free boootstrap 4 templates, Download free bootstrap 4.1 landing page, free boootstrap 4.1.1 templates, meyawo Landing page">
-                    </div>
-                    <div class="content-holder">
-                        <h6 class="title">Startup Insception program at Nvidia</h6>
+<a class="skip" href="#main">Skip to content</a>
 
-                        <p class="post-details">
-                            <a href="#">By: Nvidia</a>
-                            <a href="#"><i class="ti-heart text-danger"></i> 92</a>
-                            <a href="#"><i class="ti-comment"></i>2</a>
-                        </p>
-                        
-                        <p>🚀 After the successful #GenAICon2023, Nascom.ai concluded #DevCon2023 at NVIDIA's Bengaluru campus.</p>
+<header class="bar pill-nav" id="pill-nav">
+  <a class="pill-nav__logo pill-nav__surface bar-name" href="#home" aria-label="Mayur B. Ingole, back to the top">
+    <svg class="pill-nav__mark" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path stroke="#f4f4f5" d="M2 14l4-5 3 3 4-6"/><path stroke="#e6b24a" d="M13 6l3 6 2-2 4 8"/></svg>
+  </a>
+  <nav class="pill-nav__bar pill-nav__surface" id="site-nav" aria-label="Main">
+    <ul class="pill-nav__list">
+      <li class="pill-nav__slot"><a class="pill-nav__item" href="#home"><span class="pill-nav__face">Home</span></a></li>
+      <li class="pill-nav__slot"><a class="pill-nav__item" href="#about"><span class="pill-nav__face">About</span></a></li>
+      <li class="pill-nav__slot"><a class="pill-nav__item" href="#experience"><span class="pill-nav__face">Experience</span></a></li>
+      <li class="pill-nav__slot"><a class="pill-nav__item" href="#education"><span class="pill-nav__face">Education</span></a></li>
+      <li class="pill-nav__slot"><a class="pill-nav__item" href="#expertise"><span class="pill-nav__face">Expertise</span></a></li>
+      <li class="pill-nav__slot"><a class="pill-nav__item" href="#projects"><span class="pill-nav__face">Projects</span></a></li>
+      <li class="pill-nav__slot"><a class="pill-nav__item" href="#photography"><span class="pill-nav__face">Photography</span></a></li>
+      <li class="pill-nav__slot"><a class="pill-nav__item" href="#writing"><span class="pill-nav__face">Writing</span></a></li>
+      <li class="pill-nav__slot"><a class="pill-nav__item" href="#contact"><span class="pill-nav__face">Contact</span></a></li>
+    </ul>
+  </nav>
+  <a class="bar-cv" href="https://drive.google.com/drive/folders/1gjOrhBAaJQPXz1S-Lf3fMHDxD2tjFVDh?usp=sharing" target="_blank" rel="noopener">My CV</a>
+  <button class="pill-nav__toggle pill-nav__surface" type="button" aria-expanded="false" aria-controls="menu-panel" aria-label="Open menu">
+    <span class="pill-nav__burger" aria-hidden="true"><span></span><span></span></span>
+  </button>
+</header>
 
-                        <p>🤝 The two-day #GenAIDevCon2023 was tailored for developers and data scientists from 15 nasscom #GenAIFoundry startups, focusing on advanced AI techniques.</p>
+<main id="main">
 
-                        <p>Highlights:</p>
-                        <ul>
-                            <li>🎯 Multi-GPU Distributed Training for enhanced performance</li>
-                            <li>🎯 End-to-End workflows for Large Language Models with NeMo Framework</li>
-                            <li>🎯 TensorRT and Triton Inference for Deep Learning</li>
-                            <li>🎯 Accelerating Diffusion Pipelines with TensorRT and Faster Transformer</li>
-                            <li>🎯 Developing Indic Automatic Speech Recognition and Text-to-Speech models</li>
-                            <li>🎯 Practical skills in advanced AI techniques from feature extraction to decoding</li>
-                        </ul>
-                        
-
-                        <p>🙏 Thanks to NVIDIA for hosting the enriching #GenAIDevCon2023!</p>
-
-                        <a href="https://www.linkedin.com/posts/nasscom-ai_genaicon2023-devcon2023-genaidevcon2023-activity-7130435155223089152-pHZm?utm_source=share&utm_medium=member_desktop" class="read-more">Read more <i class="ti-angle-double-right"></i></a>
-                    </div>
-                </div><!-- end of blog wrapper -->
-                <!-- blog-card -->
-                <div class="blog-card">
-                    <div class="img-holder">
-                        <img src="assets/imgs/CNN.png" alt="Download free bootstrap 4 landing page, free boootstrap 4 templates, Download free bootstrap 4.1 landing page, free boootstrap 4.1.1 templates, meyawo Landing page">
-                    </div>
-                    <div class="content-holder">
-                        <h6 class="title">Simple Convolutional Neural Network (CNN) for Dummies in PyTorch: A Step-by-Step Guide</h6>
-
-                        <p class="post-details">
-                            <a href="#">By: Mayur</a>
-                        </p>
-                        
-                        <p>In this blog post, we delve into constructing and training a basic Convolutional Neural Network (CNN) using PyTorch, focusing on the MNIST dataset of handwritten digits. The guide covers importing libraries, defining the CNN architecture with convolutional and pooling layers, setting up hyperparameters, and evaluating model performance. By following these steps, readers will learn how CNNs efficiently handle image data and gain hands-on experience with PyTorch's capabilities.</p>
-
-                        <a href="https://medium.com/@myringoleMLGOD/simple-convolutional-neural-network-cnn-for-dummies-in-pytorch-a-step-by-step-guide-6f4109f6df80" class="read-more">Read more <i class="ti-angle-double-right"></i></a>
-                    </div>
-                </div><!-- end of blog wrapper -->
-                <!-- blog-card -->
-
-                <!-- blog-card -->
-                <div class="blog-card">
-                    <div class="img-holder">
-                        <img src="assets/imgs/blogpandas.jpeg" alt="Download free bootstrap 4 landing page, free boootstrap 4 templates, Download free bootstrap 4.1 landing page, free boootstrap 4.1.1 templates, meyawo Landing page">
-                    </div>
-                    <div class="content-holder">
-                        <h6 class="title">PandasAI: Automate Your Data Analysis with AI</h6>
-
-                        <p class="post-details">
-                            <a href="#">By: Mayur</a>
-                        </p>
-                        
-                        <p>The blog post introduces PandasAI, a Python library that integrates Generative AI capabilities with the popular data analysis tool, pandas. It provides an overview of how PandasAI can automate and enhance data analysis, including quick installation steps, usage examples, and key features such as data filtering, plotting, and shortcuts for tasks like data cleaning and feature generation. Resources for further exploration are also provided, including documentation and links to the GitHub project.</p>
-
-                        <a href="https://medium.com/@myringoleMLGOD/pandasai-automate-your-data-analysis-with-ai-ae25ea12e457" class="read-more">Read more <i class="ti-angle-double-right"></i></a>
-                    </div>
-                </div><!-- end of blog wrapper -->
-                <!-- blog-card -->
-                 <!-- blog-card -->
-                <div class="blog-card">
-                    <div class="img-holder">
-                        <img src="assets/imgs/charwak.jpeg" alt="Download free bootstrap 4 landing page, free boootstrap 4 templates, Download free bootstrap 4.1 landing page, free boootstrap 4.1.1 templates, meyawo Landing page">
-                    </div>
-                    <div class="content-holder">
-                        <h6 class="title">Charvaka (or Carvaka) (चार्वाक दर्शन) Philosophy: A Detailed Exploration</h6>
-
-                        <p class="post-details">
-                            <a href="#">By: Mayur</a>
-                        </p>
-                        
-                        <p>In this philosophical blog post, we explore Charvaka (or Carvaka) philosophy, an ancient Indian school known for its materialistic and skeptical outlook. Emphasizing empiricism, Charvaka rejects spiritualism and metaphysics, arguing that only sensory experience is valid. The philosophy promotes hedonism, focusing on pleasure and pain as life’s primary goals. Emerging around the 6th century BCE, Charvaka faced significant opposition from other philosophical schools but contributed to the broader debate by challenging religious orthodoxy and emphasizing practical ethics. Its principles resonate with modern secular and scientific perspectives, offering a unique stance on living a fulfilling, evidence-based life.</p>
-
-                        <a href="https://medium.com/@myringoleMLGOD/charvaka-or-carvaka-चार्वाक-दर्शन-philosophy-a-detailed-exploration-a27cf979f801" class="read-more">Read more <i class="ti-angle-double-right"></i></a>
-                    </div>
-                </div><!-- end of blog wrapper -->
-                <!-- blog-card -->
-
-            </div>
-        </div>
-
-    <section class="section" id="projects">
-        <div class="container">
-            <h2 class="mb-5">Projects<span class="text-danger"></span></h2>
-            <div class="row">
-                <div class="blog-card">
-                    <div class="img-holder">
-                        <img src="assets/imgs/LLaMa2jpeg" alt="Download free bootstrap 4 landing page, free boootstrap 4 templates, Download free bootstrap 4.1 landing page, free boootstrap 4.1.1 templates, meyawo Landing page">
-                    </div>
-                    <div class="content-holder">
-                        <h6 class="title">Paper Implementation Of 🦙 LLaMA 1 and LLaMA 2 From Scratch</h6>
-
-                        <p class="post-details">
-                            <a href="#">By: Mayur</a>
-                        </p>
-                        
-                        <p>LLaMA from Scratch: Delve into the intricacies of Large Language Model Meta AI with this project, where I'm building LLaMA 1 and 2 from the ground up using PyTorch. Expect blazing performance, meticulous optimization, and crystal-clear, no-nonsense code, featuring Key-Value (KV) caching, Rotary Positional Embeddings (RoPE), Grouped-Query Attention (GQA), SwiGLU Activation Function, and RMSNorm.</p>
-
-                        <a href="https://github.com/mayur-ml/LLaMA-From-Scratch" class="read-more">Read more github <i class="ti-angle-double-right"></i></a>
-                    </div>
-                </div><!-- end of blog wrapper -->
-                <div class="blog-card">
-                    <div class="img-holder">
-                        <img src="assets/imgs/RAG_DOC.jpeg" alt="Download free bootstrap 4 landing page, free boootstrap 4 templates, Download free bootstrap 4.1 landing page, free boootstrap 4.1.1 templates, meyawo Landing page">
-                    </div>
-                    <div class="content-holder">
-                        <h6 class="title">Retrieval-Augmented Generation (RAG) using Groq API</h6>
-
-                        <p class="post-details">
-                            <a href="#">By: Mayur</a>
-                        </p>
-                        
-                        <p>This repository implements a Retrieval Augmented Generation (RAG) system that leverages the Groq API for accelerated embedding generation. It enables users to ask questions about documents stored in a vector database, providing accurate and contextually relevant answers through a user-friendly Gradio interface.</p>
-
-                        <a href="https://github.com/mayur-ml/Simple-Retrieval-Augmented-Generation-RAG-" class="read-more">Read more github <i class="ti-angle-double-right"></i></a>
-                    </div>
-                </div><!-- end of blog wrapper -->
-                <div class="blog-card">
-                    <div class="img-holder">
-                        <img src="assets/imgs/blogyolo.jpeg" alt="Download free bootstrap 4 landing page, free boootstrap 4 templates, Download free bootstrap 4.1 landing page, free boootstrap 4.1.1 templates, meyawo Landing page">
-                    </div>
-                    <div class="content-holder">
-                        <h6 class="title">Paper Implementation YOLO from Scratch in PyTorch</h6>
-
-                        <p class="post-details">
-                            <a href="#">By: Mayur</a>
-                        </p>
-                        
-                        <p>🚀 This project implements the YOLO (You Only Look Once) object detection algorithm from scratch using PyTorch. It
-                            includes essential components such as bounding box prediction, Intersection over Union (IoU) calculation, Non-
-                            Maximum Suppression (NMS), and Mean Average Precision (mAP) evaluation. The training pipeline involves data
-                            loading, augmentation, forward pass, loss computation, and optimization. The inference pipeline processes new
-                            images for real-time object detection. This implementation aims to provide a comprehensive understanding of
-                            YOLO's architecture and functionality.</p>
-
-                        <a href="https://github.com/mayur-ml/YOLO-From-Scratch" class="read-more">Read more <i class="ti-angle-double-right"></i></a>
-                    </div>
-                </div><!-- end of blog wrapper -->
-                <!-- blog-card -->
-                <div class="blog-card">
-                    <div class="img-holder">
-                        <img src="assets/imgs/arc.png" alt="Download free bootstrap 4 landing page, free boootstrap 4 templates, Download free bootstrap 4.1 landing page, free boootstrap 4.1.1 templates, meyawo Landing page">
-                    </div>
-                    <div class="content-holder">
-                        <h6 class="title">Attention Is All You Need (Transformer) Implementation From Scratch</h6>
-
-                        <p class="post-details">
-                            <a href="#">By: Mayur</a>
-                        </p>
-                        
-                        <p>This repository features a custom implementation of the Transformer model in PyTorch, inspired by the groundbreaking paper "Attention Is All You Need" by Vaswani et al. The Transformer model is renowned for its self-attention mechanisms that enhance NLP by capturing long-range dependencies and enabling efficient parallel processing. This implementation encompasses essential components such as multi-head self-attention, position-wise feedforward networks, and positional encoding. It is designed to provide both clarity and educational value, serving as a robust foundation for anyone interested in delving into Transformer-based architectures and extending their capabilities.</p>
-
-                        <a href="https://github.com/mayur-ml/Attention-Is-All-You-Need" class="read-more">Read More <i class="ti-angle-double-right"></i></a>
-                    </div>
-                </div><!-- end of blog wrapper -->
-                <!-- blog-card -->
-                <div class="blog-card">
-                    <div class="img-holder">
-                        <img src="assets/imgs/co2impact.jpeg" alt="Download free bootstrap 4 landing page, free boootstrap 4 templates, Download free bootstrap 4.1 landing page, free boootstrap 4.1.1 templates, meyawo Landing page">
-                    </div>       
-                    <div class="content-holder">
-                        <h6 class="title">The AI Carbon Footprint Calculator </h6>
-
-                        <p class="post-details">
-                            <a href="#">By: Mayur</a>
-                        </p>
-                        
-                        <p>The AI Carbon Footprint Calculator is an innovative tool designed to quantify the environmental impact of machine learning operations. By calculating the CO2 emissions and energy consumption associated with GPU usage, this project offers users meaningful insights into their computational footprint. The tool provides relatable analogies, such as the number of trees needed to offset emissions or the equivalent energy consumption, helping users understand and mitigate their environmental impact. With an emphasis on responsible computing, this project encourages sustainable practices in AI development and data science.</p>
-
-                        <a href="https://mayur-ml.github.io/ML-CO2-IMPACT/" class="read-more">Visit Website <i class="ti-angle-double-right"></i></a>
-                    </div>
-                </div><!-- end of blog wrapper -->
-
-                <!-- blog-card -->
-                <div class="blog-card">
-                    <div class="img-holder">
-                        <img src="assets/imgs/bloglandmark.jpeg" alt="Download free bootstrap 4 landing page, free boootstrap 4 templates, Download free bootstrap 4.1 landing page, free boootstrap 4.1.1 templates, meyawo Landing page">
-                    </div>
-                    <div class="content-holder">
-                        <h6 class="title">Multi Landmarks Tracking with OpenCV and Mediapipe</h6>
-
-                        <p class="post-details">
-                            <a href="#">By: Mayur</a>
-                        </p>
-                        
-                        <p>This project uses Mediapipe to perform real-time multi-landmark tracking for Pose Estimation, Face Detection, and Hand Tracking. It captures webcam video, overlays detected landmarks, and displays the result. Key features include tracking human body poses, detecting faces, and tracking hand landmarks. Installation involves cloning the repository, installing dependencies, and running the script.</p>
-
-                        <a href="https://github.com/mayur-ml/Multi-Landmark-Tracking" class="read-more">Read more <i class="ti-angle-double-right"></i></a>
-                    </div>
-                </div><!-- end of blog wrapper -->
-                <!-- blog-card -->
-                <div class="blog-card">
-                    <div class="img-holder">
-                        <img src="assets/imgs/blogrenal.jpeg" alt="Download free bootstrap 4 landing page, free boootstrap 4 templates, Download free bootstrap 4.1 landing page, free boootstrap 4.1.1 templates, meyawo Landing page">
-                    </div>
-                    <div class="content-holder">
-                        <h4 class="title">Risk Modelling for Renal Post Transplant Complications</h4>
-
-                        <p class="post-details">
-                            <a href="#">By: Mayur</a>
-                        </p>
-                        
-                        <p>This project uses machine learning to predict post-transplant complications in renal transplant patients, improving clinical outcomes. Utilizing Python with libraries like pandas, numpy, and scikit-survival, it evaluates models such as Random Survival Forest and Elastic Net-Based Cox. Key evaluation metrics include the Concordance index and Brier Score. Critical insights show that higher levels of platelets, hemoglobin, and white blood cell counts correlate with better graft survival. Note: Dataset and code are under NDA.</p>
-
-                        <a href="https://github.com/mayur-ml/Risk-Modelling-for-Renal-Post-Transplant-Complications" class="read-more">Read more <i class="ti-angle-double-right"></i></a>
-                    </div>
-                </div><!-- end of blog wrapper -->
-
-                <div class="blog-card">
-                    <div class="img-holder">
-                        <img src="assets/imgs/blogsolar.jpeg" alt="Download free bootstrap 4 landing page, free boootstrap 4 templates, Download free bootstrap 4.1 landing page, free boootstrap 4.1.1 templates, meyawo Landing page">
-                    </div>
-                    <div class="content-holder">
-                        <h4 class="title">Solar Panel Failure Prediction</h4>
-
-                        <p class="post-details">
-                            <a href="#">By: Mayur</a>
-                        </p>
-                        
-                        <p>This project develops a machine learning model to predict solar panel failures, enhancing maintenance and reducing operational costs. Using Python 3.9.12 and libraries like pandas, numpy, and scikit-learn, the model analyzes factors such as temperature, humidity, and panel age. The dataset is sourced from a study on fault scenarios in grid-connected PV systems. The goal is to enable proactive maintenance through accurate fault prediction.</p>
-
-                        <a href="https://github.com/mayur-ml/Solar-Panel-Failure-Prediction-" class="read-more">Read more <i class="ti-angle-double-right"></i></a>
-                    </div>
-
-            </div>
-        </div>
-
-
-    </section>
-    <div class="section contact" id="contact">
-        <div id="map" class="map"></div>
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-8">
-                    <div class="contact-form-card">
-                        <h4 class="contact-title">Send a message</h4>
-                        <form action="https://formspree.io/f/mnqekrdb" method="POST">
-                            <div class="form-group">
-                                <input class="form-control" type="text" placeholder="Name *" name="Name" required>
-                            </div>
-                            <div class="form-group">
-                                <input class="form-control" type="email" placeholder="Email *" name="_replyto" required>
-                            </div>
-                            <div class="form-group">
-                                <textarea class="form-control" id="message" placeholder="Message *" name="Message" rows="7" required></textarea>
-                            </div>
-                            <div class="form-group">
-                                <button type="submit" class="form-control btn btn-primary">Send Message</button>
-                            </div>
-                        </form>
-                    </div>
-                </div>
-                <div class="col-lg-4">
-                    <div class="contact-info-card">
-                        <h4 class="contact-title">Get in touch</h4>
-                        <div class="row mb-2">
-                            <div class="col-1 pt-1 mr-1">
-                                <i class="ti-map-alt icon-md"></i>
-                            </div>
-                            <div class="col-10">
-                                <h6 class="d-inline">Address :<br> <span class="text-muted">Bengaluru, India. | Nagpur, India</span></h6>
-                            </div>
-                        </div>
-                        <div class="row mb-2">
-                            <div class="col-1 pt-1 mr-1">
-                                <i class="ti-envelope icon-md"></i>
-                            </div>
-                            <div class="col-10">
-                                <h6 class="d-inline">Email :<br> <span class="text-muted">myringole@gmail.com</span></h6>
-                            </div>
-                        </div>
-                        <ul class="social-icons pt-4">
-                            <li class="social-item"><a class="social-link text-dark" href="https://x.com/MAYURINGOLE16"><i class="ti-twitter" aria-hidden="true"></i></a></li>
-                            <li class="social-item"><a class="social-link text-dark" href="https://www.linkedin.com/in/mayur-ingole-415386170"><i class="ti-linkedin" aria-hidden="true"></i></a></li>
-                            <li class="social-item"><a class="social-link text-dark" href="https://github.com/Mayur-ml"><i class="ti-github" aria-hidden="true"></i></a></li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
+  <!-- HOME: one photograph, two ways of seeing it -->
+  <section id="home" class="hero" data-section="Home">
+    <div class="valley" id="valley">
+      <picture class="valley-layer valley-photo">
+        <source media="(max-width: 760px)" type="image/webp" sizes="100vw"
+                srcset="assets/imgs/site/valley-photo-tall-640.webp 640w, assets/imgs/site/valley-photo-tall-1080.webp 1080w">
+        <img src="assets/imgs/site/valley-photo-1600.webp" sizes="100vw" width="2400" height="1441" fetchpriority="high"
+             srcset="assets/imgs/site/valley-photo-1000.webp 1000w, assets/imgs/site/valley-photo-1600.webp 1600w, assets/imgs/site/valley-photo-2400.webp 2400w"
+             alt="Mayur sitting above a river valley at dusk, holding a cup and looking across at the hills.">
+      </picture>
+      <picture class="valley-layer valley-edges">
+        <source media="(max-width: 760px)" type="image/webp" sizes="100vw"
+                srcset="assets/imgs/site/valley-edges-tall-640.webp 640w, assets/imgs/site/valley-edges-tall-1080.webp 1080w">
+        <img src="assets/imgs/site/valley-edges-1600.webp" sizes="100vw" width="2400" height="1441"
+             srcset="assets/imgs/site/valley-edges-1000.webp 1000w, assets/imgs/site/valley-edges-1600.webp 1600w, assets/imgs/site/valley-edges-2400.webp 2400w"
+             alt="">
+      </picture>
+      <div class="divider" id="divider" role="slider" tabindex="0"
+           aria-label="Compare the edge map with the photograph" aria-valuemin="0" aria-valuemax="100" aria-valuenow="58"
+           aria-valuetext="58 percent edge map">
+        <span class="divider-label divider-ml">Machine Learning Engineer</span>
+        <span class="divider-grip" aria-hidden="true"></span>
+        <span class="divider-label divider-tr">Traveller</span>
+      </div>
     </div>
-    
+    <div class="hero-text">
+      <h1>Mayur B. Ingole</h1>
+      <p class="hero-role">Machine Learning Engineer and traveller, building and deploying models for speech, images and language.</p>
+      <p class="hero-links">
+        <a class="solid hero-cv" href="https://drive.google.com/drive/folders/1gjOrhBAaJQPXz1S-Lf3fMHDxD2tjFVDh?usp=sharing" target="_blank" rel="noopener">Download my CV</a>
+        <a href="#projects">See my projects</a>
+        <a href="https://www.linkedin.com/in/mayur-ingole-415386170" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/Mayur-ml" target="_blank" rel="noopener">GitHub</a>
+      </p>
     </div>
-    <footer class="footer py-3">
-        <div class="container">
-            <p class="small mb-0 text-light">
-                &copy; <script>document.write(new Date().getFullYear())</script> Created With <i class="ti-heart text-danger"></i> By <a href="https://www.linkedin.com/in/mayur-ingole-415386170/" target="_blank"><span class="text-danger" title="Bootstrap 4 Themes and Dashboards"> | MLGod |</span></a> 
-            </p>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about" data-section="About">
+    <h2>Who am I?</h2>
+    <div class="about-text">
+      <p class="about-lead">As an AI enthusiast deeply immersed in the ever-evolving world of technology, my journey has led me to an exhilarating intersection where I explore the frontiers of Generative AI, 3D GANs, Transformers, and Multi-modal Machine Learning.</p>
+      <p>I’m currently rocking the Data Scientist role, I specialize in leveraging cutting-edge open-source models for speech and image processing, driving innovation in ongoing projects. My passion lies in pushing the boundaries of ML capabilities while fostering development within my team.</p>
+      <p>With a proven track record of collecting, cleaning, and analyzing data, as well as building and deploying machine learning models, I am dedicated to delivering impactful solutions for real-world challenges.</p>
+    </div>
+    <figure class="about-portrait wipe">
+      <img src="assets/imgs/site/mayur-portrait-560.webp" width="1394" height="1680" loading="lazy" decoding="async"
+           srcset="assets/imgs/site/mayur-portrait-560.webp 560w, assets/imgs/site/mayur-portrait-1000.webp 1000w"
+           sizes="(max-width: 760px) 70vw, 34vw" alt="Portrait of Mayur in sunglasses and a navy jacket beside a river.">
+    </figure>
+    <dl class="about-facts">
+      <div><dt>Based in</dt><dd>Bengaluru, India</dd></div>
+      <div><dt>Birthdate</dt><dd>14/08/2000</dd></div>
+      <div><dt>Languages</dt><dd>English, Marathi, Hindi</dd></div>
+      <div><dt>CV</dt><dd><a href="https://drive.google.com/drive/folders/1gjOrhBAaJQPXz1S-Lf3fMHDxD2tjFVDh?usp=sharing" target="_blank" rel="noopener">Download my CV</a></dd></div>
+    </dl>
+  </section>
+
+  <!-- EXPERIENCE: each block is as tall as the time spent there.
+       data-from / data-to are year-month; data-to="now" keeps growing. -->
+  <section id="experience" class="experience" data-section="Experience">
+    <div class="section-head">
+      <h2>Experience</h2>
+      <p>Each block is as tall as the time I spent there. Choose one to read about it.</p>
+    </div>
+    <ol class="strata" id="strata">
+      <li>
+        <button type="button" class="stratum" id="role-stealth" aria-expanded="true" aria-controls="panel-stealth" data-from="2025-02" data-to="now" style="--months:22">
+          <span class="stratum-org">Stealth Mode</span><span class="stratum-dates">2/2025 – present</span>
+        </button>
+        <article class="role" id="panel-stealth" aria-labelledby="role-stealth">
+          <h3>Machine Learning Engineer</h3>
+          <p class="role-meta">Stealth Mode, Bengaluru (Remote)<br>2/2025 – present</p>
+          <p>Early-stage. Zero to one. Building next-gen AI agents from absolute zero. Crafting mind-blowing generative models &amp; hyper-realistic speech synthesis to redefine how humans talk to machines. If it sounds crazy, you're not dreaming — we're making it real.</p>
+        </article>
+      </li>
+      <li>
+        <button type="button" class="stratum" id="role-neuralgarage" aria-expanded="false" aria-controls="panel-neuralgarage" data-from="2023-08" data-to="2025-02" style="--months:18">
+          <span class="stratum-org">NeuralGarage (VisualDub.ai)</span><span class="stratum-dates">8/2023 – 2/2025</span>
+        </button>
+        <article class="role" id="panel-neuralgarage" aria-labelledby="role-neuralgarage">
+          <h3>Machine Learning Analyst</h3>
+          <p class="role-meta">NeuralGarage (VisualDub.ai), Bengaluru<br>8/2023 – 2/2025</p>
+          <p>Developed cutting-edge models for speech and image processing and reworked research to enhance facial landmarks tracking and audio techniques. Created a robust desktop editor for VisualDub.ai with Python-PyQt, including features for updates, anti-piracy, and user management. Spearheaded integration of advanced systems for improved functionality and security. Actively contributed to internal initiatives, driving innovation and elevating the organization's machine learning capabilities.</p>
+        </article>
+      </li>
+      <li>
+        <button type="button" class="stratum" id="role-connou" aria-expanded="false" aria-controls="panel-connou" data-from="2023-02" data-to="2023-08" style="--months:6">
+          <span class="stratum-org">Connou</span><span class="stratum-dates">02/2023 – 08/2023</span>
+        </button>
+        <article class="role" id="panel-connou" aria-labelledby="role-connou">
+          <h3>Data Scientist</h3>
+          <p class="role-meta">Connou, Tübingen, Germany (Remote)<br>02/2023 – 08/2023</p>
+          <p>Enhanced organization's application connecting algorithm, while collecting, cleaning, and preparing extensive user data for analysis, implementing ML models, and building data processing pipelines. Proficiently developed clean, efficient Python code with thorough unit testing, actively contributing to business strategy formulation and execution.</p>
+        </article>
+      </li>
+      <li>
+        <button type="button" class="stratum" id="role-innodatatics" aria-expanded="false" aria-controls="panel-innodatatics" data-from="2022-11" data-to="2023-02" style="--months:3">
+          <span class="stratum-org">innodatatics.ai</span><span class="stratum-dates">11/2022 – 02/2023</span>
+        </button>
+        <article class="role" id="panel-innodatatics" aria-labelledby="role-innodatatics">
+          <h3>Data Scientist - Intern</h3>
+          <p class="role-meta">innodatatics.ai, Bengaluru<br>11/2022 – 02/2023</p>
+          <p>Supported senior team members in ML projects, conducting data preprocessing, model development, and evaluation, while also contributing innovative ideas and insights derived from exploratory data analysis, algorithm implementation, and hyperparameter tuning.</p>
+        </article>
+      </li>
+    </ol>
+  </section>
+
+  <!-- EDUCATION: oldest to newest, left to right, climbing -->
+  <section id="education" class="education" data-section="Education">
+    <h2>Education</h2>
+    <ol class="climb">
+      <li>
+        <p class="climb-date">2016</p>
+        <h3>High School</h3>
+        <p>In high school, I developed a strong academic foundation and honed essential skills through both classroom learning and extracurricular activities.</p>
+      </li>
+      <li>
+        <p class="climb-date">2016 – 2019</p>
+        <h3>Diploma in Mechanical Engineering</h3>
+        <p>During my diploma in mechanical engineering, I acquired foundational knowledge and practical skills in various aspects of mechanical design, analysis, and manufacturing. This hands-on experience laid the groundwork for my further studies and career pursuits in the field.</p>
+      </li>
+      <li>
+        <p class="climb-date">2019 – 2022</p>
+        <h3>Bachelor's of Engineering</h3>
+        <p class="climb-grade">CGPA 8.98 / 10</p>
+        <p>During my mechanical engineering studies, exposure to MATLAB and C++ sparked my interest in computational mathematics and technical computing. Discovering OpenAI's GPT-2 paper and witnessing AI's potential amid the COVID-19 pandemic served as transformative moments, motivating me to explore machine learning. This journey allowed me to bridge my engineering background with the dynamic field of artificial intelligence. Alongside, I cultivated a robust foundation in mechanical engineering, enhancing my interdisciplinary expertise and preparing me for the challenges ahead.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- CV -->
+  <a class="cv-band" href="https://drive.google.com/drive/folders/1gjOrhBAaJQPXz1S-Lf3fMHDxD2tjFVDh?usp=sharing" target="_blank" rel="noopener">
+    <span class="cv-big">Download my CV</span>
+    <svg viewBox="0 0 100 100" aria-hidden="true"><path class="cv-arrow" d="M50 8v58M26 44l24 24 24-24"/><path d="M12 90h76"/></svg>
+  </a>
+
+  <!-- EXPERTISE: data-used lists the ids of work on this page whose description mentions the skill -->
+  <section id="expertise" class="expertise" data-section="Expertise">
+    <div class="section-head">
+      <h2>Expertise</h2>
+      <p>Choose an underlined skill to see where on this page I used it.</p>
+    </div>
+    <div class="skills" id="skills">
+      <div class="skill-row">
+        <h3>Deep Learning</h3>
+        <ul>
+          <li data-used="p-llama p-transformer p-yolo">Deep Learning</li>
+          <li data-used="p-yolo p-landmarks">Computer Vision</li>
+          <li data-used="role-stealth p-rag">Generative AI</li>
+          <li>3D Reconstruction</li>
+          <li>Multimodal Deep Learning</li>
+          <li>Graph Neural Networks</li>
+          <li data-used="p-transformer">Natural Language Processing</li>
+          <li data-used="p-llama">LLMs</li>
+          <li data-used="p-renal p-solar">Classical ML algorithms</li>
+        </ul>
+      </div>
+      <div class="skill-row">
+        <h3>Machine Learning tech stack</h3>
+        <ul>
+          <li data-used="p-llama p-transformer p-yolo w-cnn">PyTorch</li>
+          <li data-used="p-landmarks">OpenCV</li>
+          <li>Hugging Face</li>
+          <li>PyTorch Lightning</li>
+          <li>Transformers</li>
+          <li>TensorRT</li>
+          <li>TorchScript</li>
+          <li>ONNX</li>
+          <li data-used="p-renal p-solar">NumPy</li>
+          <li data-used="p-renal p-solar w-pandasai">Pandas</li>
+          <li>Linux</li>
+        </ul>
+      </div>
+      <div class="skill-row">
+        <h3>Programming languages</h3>
+        <ul>
+          <li data-used="role-neuralgarage role-connou p-renal p-solar">Python</li>
+          <li>SQL</li>
+          <li>HTML</li>
+        </ul>
+      </div>
+      <div class="skill-row">
+        <h3>Cloud: AWS</h3>
+        <ul>
+          <li>S3 Bucket</li>
+          <li>Amazon RDS</li>
+          <li>EC2 Instance</li>
+          <li>SageMaker</li>
+          <li>Lambda</li>
+        </ul>
+      </div>
+      <div class="skill-row">
+        <h3>Databases</h3>
+        <ul><li>MySQL</li><li>MongoDB</li></ul>
+      </div>
+      <div class="skill-row">
+        <h3>Web frameworks and APIs</h3>
+        <ul><li>API</li><li>Flask</li><li>FastAPI</li><li>Postman</li><li>RESTful API</li></ul>
+      </div>
+      <div class="skill-row">
+        <h3>Applications and analytics</h3>
+        <ul>
+          <li data-used="role-neuralgarage">PyQt, designing GUI applications</li>
+          <li>Data Analytics</li>
+          <li>Tableau</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="nvidia" class="news" data-section="News">
+    <img src="assets/imgs/site/devcon-2023-800.webp" srcset="assets/imgs/site/devcon-2023-480.webp 480w, assets/imgs/site/devcon-2023-800.webp 800w"
+         sizes="(max-width: 760px) 92vw, 46vw" width="800" height="600" loading="lazy" decoding="async" alt="Group photo of attendees at DevCon2023 on NVIDIA's Bengaluru campus.">
+    <div>
+      <h2>Startup Inception program at Nvidia</h2>
+      <p class="news-by">News, by Nvidia</p>
+      <p>After the successful #GenAICon2023, Nascom.ai concluded #DevCon2023 at NVIDIA's Bengaluru campus.</p>
+      <p>The two-day #GenAIDevCon2023 was tailored for developers and data scientists from 15 nasscom #GenAIFoundry startups, focusing on advanced AI techniques.</p>
+      <details>
+        <summary>Highlights</summary>
+        <ul>
+          <li>Multi-GPU Distributed Training for enhanced performance</li>
+          <li>End-to-End workflows for Large Language Models with NeMo Framework</li>
+          <li>TensorRT and Triton Inference for Deep Learning</li>
+          <li>Accelerating Diffusion Pipelines with TensorRT and Faster Transformer</li>
+          <li>Developing Indic Automatic Speech Recognition and Text-to-Speech models</li>
+          <li>Practical skills in advanced AI techniques from feature extraction to decoding</li>
+        </ul>
+        <p>Thanks to NVIDIA for hosting the enriching #GenAIDevCon2023!</p>
+      </details>
+      <a class="work-link" href="https://www.linkedin.com/posts/nasscom-ai_genaicon2023-devcon2023-genaidevcon2023-activity-7130435155223089152-pHZm?utm_source=share&amp;utm_medium=member_desktop" target="_blank" rel="noopener">Read the post on LinkedIn</a>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects" data-section="Projects">
+    <div class="section-head">
+      <h2>Projects</h2>
+      <div class="filters" id="filters" role="group" aria-label="Filter projects">
+        <button type="button" aria-pressed="true" data-filter="all">All</button>
+        <button type="button" aria-pressed="false" data-filter="language">Language models</button>
+        <button type="button" aria-pressed="false" data-filter="vision">Computer vision</button>
+        <button type="button" aria-pressed="false" data-filter="applied">Applied ML</button>
+      </div>
+    </div>
+
+    <div class="works" id="works">
+      <article class="work work-llama" id="p-llama" data-kind="language" data-name="LLaMA From Scratch">
+        <div class="figure" data-figure="rope"></div>
+        <div class="work-text">
+          <h3>Paper Implementation Of LLaMA 1 and LLaMA 2 From Scratch</h3>
+          <p>LLaMA from Scratch: Delve into the intricacies of Large Language Model Meta AI with this project, where I'm building LLaMA 1 and 2 from the ground up using PyTorch. Expect blazing performance, meticulous optimization, and crystal-clear, no-nonsense code, featuring Key-Value (KV) caching, Rotary Positional Embeddings (RoPE), Grouped-Query Attention (GQA), SwiGLU Activation Function, and RMSNorm.</p>
+          <p class="work-tech">PyTorch, KV caching, RoPE, GQA, SwiGLU, RMSNorm</p>
+          <a class="work-link" href="https://github.com/mayur-ml/LLaMA-From-Scratch" target="_blank" rel="noopener">View LLaMA on GitHub</a>
         </div>
-    </footer>
+      </article>
 
-	<!-- core  -->
-    <script src="assets/vendors/jquery/jquery-3.4.1.js"></script>
-    <script src="assets/vendors/bootstrap/bootstrap.bundle.js"></script>
+      <article class="work work-transformer" id="p-transformer" data-kind="language" data-name="Attention Is All You Need">
+        <div class="work-text">
+          <h3>Attention Is All You Need (Transformer) Implementation From Scratch</h3>
+          <p>This repository features a custom implementation of the Transformer model in PyTorch, inspired by the groundbreaking paper "Attention Is All You Need" by Vaswani et al. The Transformer model is renowned for its self-attention mechanisms that enhance NLP by capturing long-range dependencies and enabling efficient parallel processing. This implementation encompasses essential components such as multi-head self-attention, position-wise feedforward networks, and positional encoding. It is designed to provide both clarity and educational value, serving as a robust foundation for anyone interested in delving into Transformer-based architectures and extending their capabilities.</p>
+          <p class="work-tech">PyTorch, multi-head self-attention, positional encoding</p>
+          <a class="work-link" href="https://github.com/mayur-ml/Attention-Is-All-You-Need" target="_blank" rel="noopener">View Transformer on GitHub</a>
+        </div>
+        <div class="figure" data-figure="attention"></div>
+      </article>
 
-    <!-- bootstrap 3 affix -->
-    <script src="assets/vendors/bootstrap/bootstrap.affix.js"></script>
+      <article class="work work-yolo" id="p-yolo" data-kind="vision" data-name="YOLO from Scratch">
+        <div class="figure" data-figure="iou"></div>
+        <div class="work-text">
+          <h3>Paper Implementation YOLO from Scratch in PyTorch</h3>
+          <p>This project implements the YOLO (You Only Look Once) object detection algorithm from scratch using PyTorch. It includes essential components such as bounding box prediction, Intersection over Union (IoU) calculation, Non-Maximum Suppression (NMS), and Mean Average Precision (mAP) evaluation. The training pipeline involves data loading, augmentation, forward pass, loss computation, and optimization. The inference pipeline processes new images for real-time object detection. This implementation aims to provide a comprehensive understanding of YOLO's architecture and functionality.</p>
+          <p class="work-tech">PyTorch, IoU, NMS, mAP</p>
+          <a class="work-link" href="https://github.com/mayur-ml/YOLO-From-Scratch" target="_blank" rel="noopener">View YOLO on GitHub</a>
+        </div>
+      </article>
 
-    <!-- Isotope  -->
-    <script src="assets/vendors/isotope/isotope.pkgd.js"></script>
-    
-    <!-- Google mpas -->
-    <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCtme10pzgKSPeJVJrG1O3tjR6lk98o4w8&callback=initMap"></script>
+      <article class="work work-rag" id="p-rag" data-kind="language" data-name="RAG using Groq API">
+        <div class="work-text">
+          <h3>Retrieval-Augmented Generation (RAG) using Groq API</h3>
+          <p>This repository implements a Retrieval Augmented Generation (RAG) system that leverages the Groq API for accelerated embedding generation. It enables users to ask questions about documents stored in a vector database, providing accurate and contextually relevant answers through a user-friendly Gradio interface.</p>
+          <p class="work-tech">Groq API, vector database, Gradio</p>
+          <a class="work-link" href="https://github.com/mayur-ml/Simple-Retrieval-Augmented-Generation-RAG-" target="_blank" rel="noopener">View RAG on GitHub</a>
+        </div>
+        <div class="figure" data-figure="retrieval"></div>
+      </article>
 
-    <!-- JohnDoe js -->
-    <script src="assets/js/johndoe.js"></script>
+      <details class="more" id="p-carbon" data-kind="applied" data-name="AI Carbon Footprint Calculator">
+        <summary><h3>The AI Carbon Footprint Calculator</h3><span>GPU energy use and CO2 emissions</span></summary>
+        <div class="more-body">
+          <p>The AI Carbon Footprint Calculator is an innovative tool designed to quantify the environmental impact of machine learning operations. By calculating the CO2 emissions and energy consumption associated with GPU usage, this project offers users meaningful insights into their computational footprint. The tool provides relatable analogies, such as the number of trees needed to offset emissions or the equivalent energy consumption, helping users understand and mitigate their environmental impact. With an emphasis on responsible computing, this project encourages sustainable practices in AI development and data science.</p>
+          <a class="work-link" href="https://mayur-ml.github.io/ML-CO2-IMPACT/" target="_blank" rel="noopener">Open the calculator</a>
+        </div>
+      </details>
+      <details class="more" id="p-landmarks" data-kind="vision" data-name="Multi Landmarks Tracking">
+        <summary><h3>Multi Landmarks Tracking with OpenCV and MediaPipe</h3><span>OpenCV, MediaPipe</span></summary>
+        <div class="more-body">
+          <p>This project uses MediaPipe to perform real-time multi-landmark tracking for Pose Estimation, Face Detection, and Hand Tracking. It captures webcam video, overlays detected landmarks, and displays the result. Key features include tracking human body poses, detecting faces, and tracking hand landmarks. Installation involves cloning the repository, installing dependencies, and running the script.</p>
+          <a class="work-link" href="https://github.com/mayur-ml/Multi-Landmark-Tracking" target="_blank" rel="noopener">View landmark tracking on GitHub</a>
+        </div>
+      </details>
+      <details class="more" id="p-renal" data-kind="applied" data-name="Renal Post Transplant Risk">
+        <summary><h3>Risk Modelling for Renal Post Transplant Complications</h3><span>Python, pandas, numpy, scikit-survival</span></summary>
+        <div class="more-body">
+          <p>This project uses machine learning to predict post-transplant complications in renal transplant patients, improving clinical outcomes. Utilizing Python with libraries like pandas, numpy, and scikit-survival, it evaluates models such as Random Survival Forest and Elastic Net-Based Cox. Key evaluation metrics include the Concordance index and Brier Score. Critical insights show that higher levels of platelets, hemoglobin, and white blood cell counts correlate with better graft survival. Note: Dataset and code are under NDA.</p>
+          <a class="work-link" href="https://github.com/mayur-ml/Risk-Modelling-for-Renal-Post-Transplant-Complications" target="_blank" rel="noopener">View renal risk modelling on GitHub</a>
+        </div>
+      </details>
+      <details class="more" id="p-solar" data-kind="applied" data-name="Solar Panel Failure Prediction">
+        <summary><h3>Solar Panel Failure Prediction</h3><span>Python, pandas, numpy, scikit-learn</span></summary>
+        <div class="more-body">
+          <p>This project develops a machine learning model to predict solar panel failures, enhancing maintenance and reducing operational costs. Using Python 3.9.12 and libraries like pandas, numpy, and scikit-learn, the model analyzes factors such as temperature, humidity, and panel age. The dataset is sourced from a study on fault scenarios in grid-connected PV systems. The goal is to enable proactive maintenance through accurate fault prediction.</p>
+          <a class="work-link" href="https://github.com/mayur-ml/Solar-Panel-Failure-Prediction-" target="_blank" rel="noopener">View solar prediction on GitHub</a>
+        </div>
+      </details>
+    </div>
+  </section>
 
+  <!-- PHOTOGRAPHY: filled from assets/data/photography.js -->
+  <section id="photography" class="photography" data-section="Photography">
+    <h2>Photography</h2>
+    <div class="reel" id="reel" role="region" aria-roledescription="carousel" aria-label="Photographs" tabindex="0" hidden></div>
+    <div class="reel-bar" id="reel-bar" hidden>
+      <p id="reel-title"></p>
+      <div>
+        <button type="button" id="reel-play">Pause</button>
+        <button type="button" id="reel-prev">Previous</button>
+        <button type="button" id="reel-next">Next</button>
+        <button type="button" id="reel-full">Full screen</button>
+      </div>
+      <p class="visually-hidden" id="reel-live" aria-live="polite"></p>
+    </div>
+    <div class="plates" id="plates"></div>
+  </section>
+
+  <!-- WRITING -->
+  <section id="writing" class="writing" data-section="Writing">
+    <h2>Writing</h2>
+    <div class="articles">
+      <article id="w-charvaka">
+        <h3><a href="https://medium.com/@myringoleMLGOD/charvaka-or-carvaka-चार्वाक-दर्शन-philosophy-a-detailed-exploration-a27cf979f801" target="_blank" rel="noopener">Charvaka (or Carvaka) (<span lang="sa" class="deva">चार्वाक दर्शन</span>) Philosophy: A Detailed Exploration</a></h3>
+        <p>In this philosophical blog post, we explore Charvaka (or Carvaka) philosophy, an ancient Indian school known for its materialistic and skeptical outlook. Emphasizing empiricism, Charvaka rejects spiritualism and metaphysics, arguing that only sensory experience is valid. The philosophy promotes hedonism, focusing on pleasure and pain as life’s primary goals. Emerging around the 6th century BCE, Charvaka faced significant opposition from other philosophical schools but contributed to the broader debate by challenging religious orthodoxy and emphasizing practical ethics. Its principles resonate with modern secular and scientific perspectives, offering a unique stance on living a fulfilling, evidence-based life.</p>
+      </article>
+      <article id="w-cnn" data-name="CNN with PyTorch article">
+        <h3><a href="https://medium.com/@myringoleMLGOD/simple-convolutional-neural-network-cnn-for-dummies-in-pytorch-a-step-by-step-guide-6f4109f6df80" target="_blank" rel="noopener">Simple Convolutional Neural Network (CNN) for Dummies in PyTorch: A Step-by-Step Guide</a></h3>
+        <p>In this blog post, we delve into constructing and training a basic Convolutional Neural Network (CNN) using PyTorch, focusing on the MNIST dataset of handwritten digits. The guide covers importing libraries, defining the CNN architecture with convolutional and pooling layers, setting up hyperparameters, and evaluating model performance. By following these steps, readers will learn how CNNs efficiently handle image data and gain hands-on experience with PyTorch's capabilities.</p>
+      </article>
+      <article id="w-pandasai" data-name="PandasAI article">
+        <h3><a href="https://medium.com/@myringoleMLGOD/pandasai-automate-your-data-analysis-with-ai-ae25ea12e457" target="_blank" rel="noopener">PandasAI: Automate Your Data Analysis with AI</a></h3>
+        <p>The blog post introduces PandasAI, a Python library that integrates Generative AI capabilities with the popular data analysis tool, pandas. It provides an overview of how PandasAI can automate and enhance data analysis, including quick installation steps, usage examples, and key features such as data filtering, plotting, and shortcuts for tasks like data cleaning and feature generation. Resources for further exploration are also provided, including documentation and links to the GitHub project.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact" data-section="Contact">
+    <figure class="contact-photo wipe">
+      <img src="assets/imgs/photography/kongdori-snow-1280.webp" srcset="assets/imgs/photography/kongdori-snow-640.webp 640w, assets/imgs/photography/kongdori-snow-1280.webp 1280w, assets/imgs/photography/kongdori-snow-2200.webp 2200w"
+           sizes="(max-width: 900px) 110vw, 90vw" width="2200" height="1650" loading="lazy" decoding="async" alt="Mayur in the snow beside a wooden sign reading Kongdori, altitude 3050 m.">
+    </figure>
+    <div class="contact-body">
+      <h2>If you're in Bengaluru or Nagpur, the coffee's on me!</h2>
+      <p>Got an idea, project, or just want to talk AI? Whether it's a collaboration or a deep tech discussion, I'm all ears.</p>
+      <p class="contact-mail"><a href="mailto:myringole@gmail.com">myringole@gmail.com</a> <button type="button" id="copy-mail">Copy</button></p>
+      <form id="contact-form" action="https://formspree.io/f/mnqekrdb" method="POST">
+        <label>Name <input type="text" name="Name" autocomplete="name" required></label>
+        <label>Email <input type="email" name="_replyto" autocomplete="email" required></label>
+        <label class="wide">Message <textarea name="Message" rows="5" required></textarea></label>
+        <button class="solid" type="submit">Send message</button>
+        <p class="form-status" id="form-status" role="status"></p>
+      </form>
+      <p class="contact-place">Bengaluru, India and Nagpur, India</p>
+      <ul class="contact-links">
+        <li><a href="https://www.linkedin.com/in/mayur-ingole-415386170" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/Mayur-ml" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://x.com/MAYURINGOLE16" target="_blank" rel="noopener">Twitter (X)</a></li>
+        <li><a href="https://medium.com/@myringoleMLGOD" target="_blank" rel="noopener">Medium</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>© <span id="year">2026</span> Mayur B. Ingole</p>
+  <button type="button" id="replay-intro">Replay intro</button>
+  <a href="#home">Back to top</a>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Photograph viewer">
+  <div class="lightbox-stage" id="lightbox-stage"></div>
+  <div class="lightbox-bar">
+    <p id="lightbox-caption" aria-live="polite"></p>
+    <div>
+      <button type="button" id="lightbox-prev">Previous</button>
+      <button type="button" id="lightbox-next">Next</button>
+      <button type="button" id="lightbox-close">Close</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="assets/data/photography.js" defer></script>
+<script src="assets/js/pill-nav.js" defer></script>
+<script src="assets/js/sling.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/intro.js" defer></script>
 </body>
 </html>
